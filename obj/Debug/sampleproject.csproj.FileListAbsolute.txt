@@ -1,0 +1,16 @@
+C:\Users\NIMS\source\repos\sampleproject\bin\Debug\sampleproject.exe.config
+C:\Users\NIMS\source\repos\sampleproject\bin\Debug\sampleproject.exe
+C:\Users\NIMS\source\repos\sampleproject\bin\Debug\sampleproject.pdb
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.csprojAssemblyReference.cache
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.add.resources
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.Form1.resources
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.Properties.Resources.resources
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.csproj.GenerateResource.cache
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.csproj.CoreCompileInputs.cache
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.exe
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.pdb
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.home.resources
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.search.resources
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.stock.resources
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.viewdonor.resources
+C:\Users\NIMS\source\repos\sampleproject\obj\Debug\sampleproject.viewstock.resources
